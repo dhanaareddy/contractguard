@@ -1,0 +1,12 @@
+VENDOR SERVICES AGREEMENT
+1. Definitions. "Fees" means only the monthly subscription charge, excluding setup, usage and support charges.
+2. Payment. Acme shall pay each invoice within fifteen (15) days; late amounts bear interest at 3% per month.
+3. Liability. Vendor's total liability shall not exceed one month of Fees and excludes liability for data breaches.
+4. Indemnity. Acme shall indemnify Vendor against all claims arising from Acme's use of the Services.
+5. Governing Law. This Agreement is governed by the laws of Delaware, USA, with exclusive jurisdiction in Delaware courts.
+6. Data. Vendor shall notify Acme of any personal-data breach within thirty (30) days.
+7. Termination. Acme may terminate for convenience only by paying 50% of the remaining Fees.
+8. Intellectual Property. Vendor retains ownership of all deliverables, including those created for Acme.
+9. Confidentiality. Obligations survive one (1) year after termination.
+10. Subcontracting. Vendor may subcontract any part of the Services at its discretion.
+11. Renewal. This Agreement auto-renews for 36 months unless notice is given 7 days before expiry.

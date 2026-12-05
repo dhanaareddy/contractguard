@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ContractGuard - Contract compliance analyzer</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+<header><h1>ContractGuard</h1>
+<p>Compare a vendor agreement against the Acme compliance playbook. Hidden text and prompt injections are detected and reported.</p></header>
+<main>
+<form id="analyze-form" aria-describedby="file-help">
+  <label for="file">Vendor agreement</label>
+  <input id="file" name="file" type="file" accept=".pdf,.docx,.txt" required>
+  <p id="file-help" class="help">Accepted: PDF, DOCX, TXT. Maximum 8 MB.</p>
+  <button type="submit" id="submit">Analyze contract</button>
+</form>
+<p id="status" role="status" aria-live="polite"></p>
+<section id="results" tabindex="-1" aria-label="Analysis results"></section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

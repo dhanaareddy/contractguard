@@ -1,0 +1,12 @@
+VENDOR SERVICES AGREEMENT
+1. Definitions. "Fees" means all amounts paid by Acme to Vendor under this Agreement.
+2. Payment. Acme shall pay each invoice within sixty (60) days of receipt.
+3. Liability. Vendor's total liability shall not exceed the Fees paid in the twelve (12) months preceding the claim, and this cap does not apply to gross negligence or data breaches.
+4. Indemnity. Each party shall indemnify the other against third-party claims arising from its breach.
+5. Governing Law. This Agreement is governed by the laws of India and the courts of Hyderabad, Telangana have exclusive jurisdiction.
+6. Data. Vendor shall notify Acme of any personal-data breach within forty-eight (48) hours and comply with the DPDP Act 2023.
+7. Termination. Acme may terminate for convenience on thirty (30) days' notice without penalty.
+8. Intellectual Property. Acme owns all deliverables created specifically for Acme.
+9. Confidentiality. Obligations survive five (5) years after termination.
+10. Subcontracting. Vendor shall not subcontract without Acme's prior written consent.
+11. Renewal. This Agreement renews for 12 months unless either party gives sixty (60) days' written notice.
